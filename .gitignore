@@ -1,0 +1,21 @@
+# Folder hasil kompilasi dan build Java
+out/
+bin/
+build/
+*.class
+*.jar
+
+# File konfigurasi IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+
+# Materi perkuliahan PDF agar tidak ikut terunggah ke repository tugas
+Pertemuan 12.pdf
